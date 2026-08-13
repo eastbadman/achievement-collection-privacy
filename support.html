@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="成就集 App 技术支持与联系方式">
+  <title>成就集技术支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #f5faf7;
+      --card: #ffffff;
+      --text: #17342b;
+      --muted: #60776f;
+      --accent: #278968;
+      --border: #dce9e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #0e1717;
+        --card: #162221;
+        --text: #edf7f3;
+        --muted: #a9beb6;
+        --accent: #73d5ad;
+        --border: #2b3d39;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--text);
+      font: 17px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: clamp(28px, 6vw, 56px);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 18px 48px rgb(30 80 64 / 8%);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 44px); line-height: 1.2; }
+    h2 { margin: 36px 0 8px; font-size: 22px; }
+    p, ol { margin: 10px 0; }
+    .intro { color: var(--muted); }
+    a { color: var(--accent); }
+    footer { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--border); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>成就集技术支持</h1>
+    <p class="intro">感谢你使用“成就集”。如果你在使用过程中遇到问题，或者希望提出功能建议，可以通过以下方式联系开发者。</p>
+
+    <h2>联系方式</h2>
+    <p>技术支持邮箱：<a href="mailto:zhangxiangadd@foxmail.com">zhangxiangadd@foxmail.com</a></p>
+    <p>公开问题反馈：<a href="https://github.com/eastbadman/achievement-collection-privacy/issues">GitHub Issues</a></p>
+    <p>为了保护隐私，请勿在公开 Issue 中上传个人照片、私人记录、电话号码或其他敏感信息。包含隐私内容的问题请通过电子邮件反馈。</p>
+
+    <h2>反馈问题时建议提供</h2>
+    <ol>
+      <li>iPhone 型号；</li>
+      <li>iOS 系统版本；</li>
+      <li>问题发生前的操作步骤；</li>
+      <li>问题现象或不含个人隐私的截图。</li>
+    </ol>
+
+    <h2>常见问题</h2>
+    <p><strong>成就数据会上传到服务器吗？</strong><br>不会。当前版本的成就、进度、文字和照片仅保存在设备本地。</p>
+    <p><strong>是否支持云同步或多设备同步？</strong><br>当前版本暂不支持。</p>
+    <p><strong>删除 App 后可以恢复数据吗？</strong><br>不能。删除 App 会同时删除保存在设备本地的数据。</p>
+
+    <h2>隐私政策</h2>
+    <p><a href="index.html">查看“成就集”隐私政策</a></p>
+
+    <footer>成就集 · Achievement Collection</footer>
+  </main>
+</body>
+</html>
